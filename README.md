@@ -42,7 +42,7 @@ The three components share the armrest screen: validated readings and alerts are
 
 ## Running
 
-Requirements: **Python 3.8+**. No external libraries (stdlib only), except `pytest` for the tests.
+Requirements: **Python 3.11+**. No external libraries (stdlib only), except `pytest` for the tests.
 
 ```bash
 python demo.py
