@@ -1,5 +1,7 @@
 # Wheelchair Armrest Vital-Signs Monitor — Software Prototype
 
+[![tests](https://github.com/Ali-AL-Zahrani/wheelchair-vitals-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/Ali-AL-Zahrani/wheelchair-vitals-monitor/actions/workflows/tests.yml)
+
 Vital-signs monitoring from the **armrest of a wheelchair**: the user rests their wrist on the armrest and readings are taken continuously, with prompts to move (circulation and pressure-injury prevention).
 
 ---
@@ -40,7 +42,7 @@ The three components share the armrest screen: validated readings and alerts are
 
 ## Running
 
-Requirements: **Python 3.8+**. No external libraries (stdlib only), except `pytest` for the tests.
+Requirements: **Python 3.11+**. No external libraries (stdlib only), except `pytest` for the tests.
 
 ```bash
 python demo.py
